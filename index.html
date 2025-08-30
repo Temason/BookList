@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link href="styles.css" rel="stylesheet" />
+    <script src="app.js"></script>
+    <title>JavaScript DOM Tutorials</title>
+  </head>
+  <body>
+  	<div id="wrapper">
+	    <header>
+	    	<div id="page-banner">
+	    		<h1 class="title">MUST READ BOOKS </h1>
+				<p>Books to be read 2025</p>				
+				<form id="search-books">
+					<input type="text" placeholder="Search books..." />
+				</form>
+	    	</div>
+	    </header>
+	    <div id="book-list">
+	    	<h2 class="title">Books to Read</h2>
+	    	<ul>
+	    		<li>
+	    			<span class="name">Think and Grow Rich</span>
+	    			<span class="delete">delete</span>
+	    		</li>
+	    		<li>
+	    			<span class="name">Discovering your Potential</span>
+	    			<span class="delete">delete</span>
+	    		</li>
+	    		<li>
+	    			<span class="name">Keys to Kingdom Purposes</span>
+	    			<span class="delete">delete</span>
+	    		</li>
+	    		
+	    </div>
+	    <form id="add-book">
+			<input type="checkbox" id="hide" />
+			<label for="hide">Hide all books</label>
+	    	<input type="text" placeholder="Add a book..." />
+	    	<button>Add</button>
+	    </form>
+      <div id="tabbed-content">
+        <ul class="tabs">
+          <li data-target="#about" class="active">About</li>
+          <li data-target="#contact">Contact</li>
+        </ul>
+        <div class="panel active" id="about">
+          <p>Content for about tab...</p>
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati explicabo eveniet accusamus facere veritatis. Quia magni vero maiores nostrum dolor laborum aperiam quod aut labore?</p>
+        </div>
+        <div class="panel" id="contact">
+          <p>Content for contact tab...</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis exercitationem dolorem consectetur assumenda culpa repellendus eius, asperiores quo inventore error provident quis laborum impedit esse illo officia rerum deserunt perferendis fugit accusantium, hic quidem alias? Praesentium magnam repudiandae, sed, ullam quaerat doloremque tenetur consequuntur harum ipsum similique delectus eius temporibus perferendis ipsam, pariatur soluta asperiores.</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
